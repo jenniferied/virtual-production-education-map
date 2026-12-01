@@ -2,17 +2,15 @@
 
 Jennifer Meier · SIGGRAPH Asia 2026 Educators Forum
 
-[Open the interactive presentation](https://jenniferied.github.io/virtual-production-education-map/) · [Read the paper](https://doi.org/10.1145/3829250.3849179) · [View the 24-page supplement](https://jenniferied.github.io/virtual-production-education-map/#/supplement-pages)
+[Open the interactive presentation](https://jenniferied.github.io/virtual-production-education-map/) · [Read the paper and its supplementary material](https://doi.org/10.1145/3829250.3849179)
 
 Use **Navigation** to move back or forward and jump to a chapter. **←** and **→** move one step at a time. **H** opens or collapses the menu. **P** hides or restores the entire navigation on the audience screen. On methodology steps with a Details control, **I** opens the extended material. **1–3** switch between the record views in the main methodology.
 
-[See how four records became one](https://jenniferied.github.io/virtual-production-education-map/#/methodology?clicks=6) · [Inspect the charting sheet](https://jenniferied.github.io/virtual-production-education-map/#/charted-papers) · [Inspect the final counts](https://jenniferied.github.io/virtual-production-education-map/#/method-counts) · [Explore additional search phrases](https://jenniferied.github.io/virtual-production-education-map/#/search-phrases) · [Open the methodology Q&A](https://jenniferied.github.io/virtual-production-education-map/#/qa-methodology)
+[See how four records became one](https://jenniferied.github.io/virtual-production-education-map/#/methodology?clicks=6) · [Inspect the charting sheet](https://jenniferied.github.io/virtual-production-education-map/#/charted-papers) · [Inspect the final counts](https://jenniferied.github.io/virtual-production-education-map/#/method-counts)
 
 On the charting sheet, press **→** once to highlight the primary discipline and again to highlight the application domain.
 
 [Follow the findings](https://jenniferied.github.io/virtual-production-education-map/#/finding-growth) · [Discover more in the paper](https://jenniferied.github.io/virtual-production-education-map/#/more-in-the-paper) · [Plans for the next review](https://jenniferied.github.io/virtual-production-education-map/#/next-review-workflow) · [Takeaways for VP education research](https://jenniferied.github.io/virtual-production-education-map/#/paper-discussion-preview) · [Open the closing slide with both QR codes](https://jenniferied.github.io/virtual-production-education-map/#/read-the-paper)
-
-After the closing slide, the Q&A section opens with [what the map could miss](https://jenniferied.github.io/virtual-production-education-map/#/limitations) and [how I’d check search coverage and coding](https://jenniferied.github.io/virtual-production-education-map/#/future-review-method).
 
 ## Image and source credits
 

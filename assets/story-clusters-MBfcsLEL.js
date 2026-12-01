@@ -1,0 +1,1 @@
+var e={C1:{bg:`#5d86c5`,fg:`#fff`},C2:{bg:`#ee3025`,fg:`#fff`},C3:{bg:`#f2cd14`,fg:`#000`},C4:{bg:`#2e8b62`,fg:`#fff`},C5:{bg:`#7d4fb0`,fg:`#fff`},C6:{bg:`#f08a24`,fg:`#000`},C7:{bg:`#d9558f`,fg:`#fff`}};export{e as t};

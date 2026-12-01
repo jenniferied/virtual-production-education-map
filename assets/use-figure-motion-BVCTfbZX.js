@@ -1,0 +1,1 @@
+import{ut as e}from"./modules/shiki-Dkp0SPvM.js";import{_ as t,et as n,rt as r,tt as i}from"./index-BVrcSA7I.js";import"./client-BCmj04Py.js";function a(){let a=e(!1),{isPrintMode:o}=t(),{$renderContext:s}=r();return n(()=>{a.value=!o.value&&[`slide`,`presenter`].includes(s.value)}),i(()=>{a.value=!1}),a}export{a as t};

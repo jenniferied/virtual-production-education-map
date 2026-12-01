@@ -1,0 +1,1 @@
+var e=new Set([`Findings`,`Discussion`,`Q&A`,`Sources`]),t=t=>e.has(t.reviewChapter)&&!t.fullPageReader;export{t};

@@ -1,1 +1,0 @@
-import{ut as e}from"./modules/shiki-Dkp0SPvM.js";import{$ as t,et as n,g as r,nt as i}from"./index-B8KZApsR.js";import"./client-CieObjKj.js";function a(){let a=e(!1),{isPrintMode:o}=r(),{$renderContext:s}=i();return t(()=>{a.value=!o.value&&[`slide`,`presenter`].includes(s.value)}),n(()=>{a.value=!1}),a}export{a as t};

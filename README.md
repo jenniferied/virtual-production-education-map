@@ -8,9 +8,9 @@ Use **Navigation** to move back or forward and jump to a chapter. **←** and **
 
 [See how four records became one](https://jenniferied.github.io/virtual-production-education-map/#/methodology?clicks=6) · [Inspect the charting sheet](https://jenniferied.github.io/virtual-production-education-map/#/charted-papers) · [Inspect the final counts](https://jenniferied.github.io/virtual-production-education-map/#/method-counts) · [Explore additional search phrases](https://jenniferied.github.io/virtual-production-education-map/#/search-phrases) · [Open the methodology Q&A](https://jenniferied.github.io/virtual-production-education-map/#/qa-methodology)
 
-On the charting sheet, press **→** once to highlight the primary discipline and again to highlight the application domain. [Review the implications for teaching and research](https://jenniferied.github.io/virtual-production-education-map/#/discussion-takeaways) · [See what I would change in the next review](https://jenniferied.github.io/virtual-production-education-map/#/future-review-method)
+On the charting sheet, press **→** once to highlight the primary discipline and again to highlight the application domain.
 
-For a short presentation, start with the [three basic findings](https://jenniferied.github.io/virtual-production-education-map/#/finding-overview), then [choose an evidence example, open the discussion or go to the paper and feedback](https://jenniferied.github.io/virtual-production-education-map/#/finding-methods?clicks=1).
+[Follow the findings](https://jenniferied.github.io/virtual-production-education-map/#/finding-growth) · [See the evidence on learning](https://jenniferied.github.io/virtual-production-education-map/#/paper-evidence-preview) · [Read the teaching and research implications](https://jenniferied.github.io/virtual-production-education-map/#/paper-discussion-preview) · [See what I would change in the next review](https://jenniferied.github.io/virtual-production-education-map/#/future-review-method)
 
 ## Image and source credits
 

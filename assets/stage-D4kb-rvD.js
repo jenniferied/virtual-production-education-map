@@ -1,1 +1,0 @@
-var e=`/virtual-production-education-map/img/stage.jpg`;export{e as t};

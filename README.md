@@ -10,7 +10,9 @@ Use **Navigation** to move back or forward and jump to a chapter. **←** and **
 
 On the charting sheet, press **→** once to highlight the primary discipline and again to highlight the application domain.
 
-[Follow the findings](https://jenniferied.github.io/virtual-production-education-map/#/finding-growth) · [See the evidence on learning](https://jenniferied.github.io/virtual-production-education-map/#/paper-evidence-preview) · [Read the teaching and research implications](https://jenniferied.github.io/virtual-production-education-map/#/paper-discussion-preview) · [See what I would change in the next review](https://jenniferied.github.io/virtual-production-education-map/#/future-review-method)
+[Follow the findings](https://jenniferied.github.io/virtual-production-education-map/#/finding-growth) · [See the evidence on learning](https://jenniferied.github.io/virtual-production-education-map/#/paper-evidence-preview) · [Takeaways for VP education research](https://jenniferied.github.io/virtual-production-education-map/#/paper-discussion-preview) · [Open the closing slide with both QR codes](https://jenniferied.github.io/virtual-production-education-map/#/read-the-paper)
+
+After the closing slide, the Q&A section opens with [what the map could miss](https://jenniferied.github.io/virtual-production-education-map/#/limitations) and [what I would change in the next review](https://jenniferied.github.io/virtual-production-education-map/#/future-review-method).
 
 ## Image and source credits
 

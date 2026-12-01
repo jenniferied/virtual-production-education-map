@@ -8,6 +8,8 @@ Use **Navigation** to move back or forward and jump to a chapter. **←** and **
 
 [See how four records became one](https://jenniferied.github.io/virtual-production-education-map/#/methodology?clicks=6) · [Inspect the charting sheet](https://jenniferied.github.io/virtual-production-education-map/#/charted-papers) · [Inspect the final counts](https://jenniferied.github.io/virtual-production-education-map/#/method-counts) · [Explore additional search phrases](https://jenniferied.github.io/virtual-production-education-map/#/search-phrases) · [Open the methodology Q&A](https://jenniferied.github.io/virtual-production-education-map/#/qa-methodology)
 
+On the charting sheet, press **→** once to highlight the primary discipline and again to highlight the application domain. [Review the implications for teaching and research](https://jenniferied.github.io/virtual-production-education-map/#/discussion-takeaways) · [See what I would change in the next review](https://jenniferied.github.io/virtual-production-education-map/#/future-review-method)
+
 ## Image and source credits
 
 - Jennifer Meier, *Sixty-Five Papers in Search of a Field* (2026). First-page preview and figure excerpts from the paper, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Supplementary material by the same author. [Paper and supplemental material](https://doi.org/10.1145/3829250.3849179)

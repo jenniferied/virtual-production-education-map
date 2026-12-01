@@ -1,1 +1,0 @@
-import{b as e,z as t}from"./modules/shiki-Dkp0SPvM.js";import{rt as n}from"./index-aT8UkAUl.js";/* empty css              */var r={style:{display:`none`}},i={__name:`StoryStyles`,setup(i){let{$slidev:a,$nav:o,$clicksContext:s,$clicks:c,$page:l,$renderContext:u,$frontmatter:d}=n();return(n,i)=>(t(),e(`span`,r))}};export{i as t};

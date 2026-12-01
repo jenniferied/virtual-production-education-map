@@ -4,7 +4,7 @@ Jennifer Meier · SIGGRAPH Asia 2026 Educators Forum
 
 [Open the interactive presentation](https://jenniferied.github.io/virtual-production-education-map/) · [Read the paper](https://doi.org/10.1145/3829250.3849179) · [View the 24-page supplement](https://jenniferied.github.io/virtual-production-education-map/#/supplement-pages)
 
-Use **Navigation** to move back or forward and jump to a chapter. **←** and **→** move one step at a time. **H** opens or closes the navigation menu. The methodology slides also support **I** for details and **1–3** for alternative views.
+Use **Navigation** to move back or forward and jump to a chapter. **←** and **→** move one step at a time. **H** opens or collapses the menu. **P** hides or restores the entire navigation on the audience screen. The methodology slides also support **I** for details and **1–3** for alternative views.
 
 [See how four records became one](https://jenniferied.github.io/virtual-production-education-map/#/methodology?clicks=6) · [Inspect the final counts](https://jenniferied.github.io/virtual-production-education-map/#/methodology?clicks=17) · [Explore additional search phrases](https://jenniferied.github.io/virtual-production-education-map/#/search-phrases) · [Open Q&A](https://jenniferied.github.io/virtual-production-education-map/#/qa-included)
 
